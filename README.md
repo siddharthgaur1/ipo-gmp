@@ -4,7 +4,7 @@
 [![CI](https://github.com/siddharthgaur1/ipo-gmp/actions/workflows/ci.yml/badge.svg)](https://github.com/siddharthgaur1/ipo-gmp/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-![IPO GMP Predictor dashboard with Dashboard, Predictor, Backtest and IPO Table tabs over synthetic IPO data](docs/demo.png)
+![IPO GMP Predictor overview over synthetic IPO data](docs/demo.png)
 
 <sub>Live demo. Data is synthetic and labelled as such in-app.</sub>
 
@@ -13,10 +13,10 @@
 [![CI](https://github.com/siddharthgaur1/ipo-gmp/actions/workflows/ci.yml/badge.svg)](https://github.com/siddharthgaur1/ipo-gmp/actions/workflows/ci.yml) [![Python 3.11](https://img.shields.io/badge/python-3.11-blue.svg)](https://www.python.org/downloads/) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![No API key](https://img.shields.io/badge/API%20key-none%20needed-brightgreen)](#quickstart)
 
 > **▶ Live demo: https://siddharthgaur1-siddharthipo-gmp-srcapp-htnhfl.streamlit.app/**
-> — clickable with **no API key** (Dashboard, Predictor, Backtest, Model Info tabs on
+> — clickable with **no API key** (Overview, Predictor, Backtest, All IPOs and Model tabs on
 > synthetic data). (First load may take ~30s if the app is asleep.)
 
-![IPO GMP Predictor dashboard: filters, hit-rate, GMP-vs-actual scatter](assets/demo.png)
+![IPO GMP Predictor Backtest tab on synthetic data: signal-only average return against all IPOs, by month](assets/demo.png)
 
 > ⚠️ **The dataset is synthetic, and the metrics are circular.** The generator
 > builds the label out of the feature — `listing_gain_pct = 0.7 x gmp_pct +
